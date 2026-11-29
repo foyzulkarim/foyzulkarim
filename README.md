@@ -10,9 +10,9 @@
 | Forks | <!--TOTAL_FORKS-->617<!--/TOTAL_FORKS--> |
 | Watchers | <!--TOTAL_WATCHERS-->230<!--/TOTAL_WATCHERS--> |
 | Followers | <!--TOTAL_FOLLOWERS-->1979<!--/TOTAL_FOLLOWERS--> |
-| Views (14 days) | <!--TOTAL_VIEWS-->493<!--/TOTAL_VIEWS--> |
+| Views (14 days) | <!--TOTAL_VIEWS-->488<!--/TOTAL_VIEWS--> |
 
-<sub>Last updated: <!--LAST_UPDATED-->2026-11-28 06:49 UTC<!--/LAST_UPDATED--></sub>
+<sub>Last updated: <!--LAST_UPDATED-->2026-11-29 06:10 UTC<!--/LAST_UPDATED--></sub>
 
 ---
 
@@ -31,15 +31,15 @@ The dashboard automatically updates daily and shows trends for repositories, sta
 | Repository | Views |
 |------------|-------|
 | [claude-lens](https://github.com/foyzulkarim/claude-lens) | 76 |
-| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 63 |
-| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 55 |
+| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 62 |
 | [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 54 |
+| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 53 |
 | [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 41 |
 | [skills](https://github.com/foyzulkarim/skills) | 27 |
 | [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 26 |
-| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 14 |
-| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 13 |
-| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 12 |
+| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 18 |
+| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 17 |
+| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 14 |
 
 <!--TOP_REPOS_END-->
 
