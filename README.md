@@ -10,9 +10,9 @@
 | Forks | <!--TOTAL_FORKS-->618<!--/TOTAL_FORKS--> |
 | Watchers | <!--TOTAL_WATCHERS-->230<!--/TOTAL_WATCHERS--> |
 | Followers | <!--TOTAL_FOLLOWERS-->1979<!--/TOTAL_FOLLOWERS--> |
-| Views (14 days) | <!--TOTAL_VIEWS-->666<!--/TOTAL_VIEWS--> |
+| Views (14 days) | <!--TOTAL_VIEWS-->697<!--/TOTAL_VIEWS--> |
 
-<sub>Last updated: <!--LAST_UPDATED-->2026-12-06 06:23 UTC<!--/LAST_UPDATED--></sub>
+<sub>Last updated: <!--LAST_UPDATED-->2026-12-07 06:52 UTC<!--/LAST_UPDATED--></sub>
 
 ---
 
@@ -31,15 +31,15 @@ The dashboard automatically updates daily and shows trends for repositories, sta
 | Repository | Views |
 |------------|-------|
 | [skills](https://github.com/foyzulkarim/skills) | 137 |
-| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 86 |
-| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 76 |
-| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 74 |
-| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 56 |
+| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 90 |
+| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 83 |
+| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 78 |
+| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 57 |
 | [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 55 |
-| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 31 |
-| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 24 |
-| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 20 |
-| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 17 |
+| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 48 |
+| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 23 |
+| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 23 |
+| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 15 |
 
 <!--TOP_REPOS_END-->
 
