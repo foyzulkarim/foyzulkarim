@@ -5,14 +5,14 @@
 
 | Metric | Count |
 |--------|-------|
-| Repositories | <!--TOTAL_REPOS-->153<!--/TOTAL_REPOS--> |
-| Stars | <!--TOTAL_STARS-->1907<!--/TOTAL_STARS--> |
+| Repositories | <!--TOTAL_REPOS-->154<!--/TOTAL_REPOS--> |
+| Stars | <!--TOTAL_STARS-->1908<!--/TOTAL_STARS--> |
 | Forks | <!--TOTAL_FORKS-->618<!--/TOTAL_FORKS--> |
 | Watchers | <!--TOTAL_WATCHERS-->230<!--/TOTAL_WATCHERS--> |
 | Followers | <!--TOTAL_FOLLOWERS-->1979<!--/TOTAL_FOLLOWERS--> |
-| Views (14 days) | <!--TOTAL_VIEWS-->697<!--/TOTAL_VIEWS--> |
+| Views (14 days) | <!--TOTAL_VIEWS-->755<!--/TOTAL_VIEWS--> |
 
-<sub>Last updated: <!--LAST_UPDATED-->2026-12-07 06:52 UTC<!--/LAST_UPDATED--></sub>
+<sub>Last updated: <!--LAST_UPDATED-->2026-12-08 10:12 UTC<!--/LAST_UPDATED--></sub>
 
 ---
 
@@ -30,16 +30,16 @@ The dashboard automatically updates daily and shows trends for repositories, sta
 <!--TOP_REPOS_START-->
 | Repository | Views |
 |------------|-------|
-| [skills](https://github.com/foyzulkarim/skills) | 137 |
-| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 90 |
-| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 83 |
-| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 78 |
-| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 57 |
-| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 55 |
-| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 48 |
-| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 23 |
-| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 23 |
-| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 15 |
+| [skills](https://github.com/foyzulkarim/skills) | 169 |
+| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 92 |
+| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 91 |
+| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 74 |
+| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 65 |
+| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 60 |
+| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 50 |
+| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 22 |
+| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 22 |
+| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 14 |
 
 <!--TOP_REPOS_END-->
 
