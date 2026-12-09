@@ -7,12 +7,12 @@
 |--------|-------|
 | Repositories | <!--TOTAL_REPOS-->154<!--/TOTAL_REPOS--> |
 | Stars | <!--TOTAL_STARS-->1908<!--/TOTAL_STARS--> |
-| Forks | <!--TOTAL_FORKS-->618<!--/TOTAL_FORKS--> |
+| Forks | <!--TOTAL_FORKS-->619<!--/TOTAL_FORKS--> |
 | Watchers | <!--TOTAL_WATCHERS-->230<!--/TOTAL_WATCHERS--> |
-| Followers | <!--TOTAL_FOLLOWERS-->1979<!--/TOTAL_FOLLOWERS--> |
-| Views (14 days) | <!--TOTAL_VIEWS-->755<!--/TOTAL_VIEWS--> |
+| Followers | <!--TOTAL_FOLLOWERS-->1978<!--/TOTAL_FOLLOWERS--> |
+| Views (14 days) | <!--TOTAL_VIEWS-->728<!--/TOTAL_VIEWS--> |
 
-<sub>Last updated: <!--LAST_UPDATED-->2026-12-08 10:12 UTC<!--/LAST_UPDATED--></sub>
+<sub>Last updated: <!--LAST_UPDATED-->2026-12-09 10:13 UTC<!--/LAST_UPDATED--></sub>
 
 ---
 
@@ -30,16 +30,16 @@ The dashboard automatically updates daily and shows trends for repositories, sta
 <!--TOP_REPOS_START-->
 | Repository | Views |
 |------------|-------|
-| [skills](https://github.com/foyzulkarim/skills) | 169 |
-| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 92 |
-| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 91 |
-| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 74 |
+| [skills](https://github.com/foyzulkarim/skills) | 180 |
+| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 83 |
+| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 76 |
 | [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 65 |
-| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 60 |
-| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 50 |
-| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 22 |
-| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 22 |
-| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 14 |
+| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 58 |
+| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 52 |
+| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 49 |
+| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 23 |
+| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 23 |
+| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 16 |
 
 <!--TOP_REPOS_END-->
 
