@@ -10,9 +10,9 @@
 | Forks | <!--TOTAL_FORKS-->619<!--/TOTAL_FORKS--> |
 | Watchers | <!--TOTAL_WATCHERS-->230<!--/TOTAL_WATCHERS--> |
 | Followers | <!--TOTAL_FOLLOWERS-->1978<!--/TOTAL_FOLLOWERS--> |
-| Views (14 days) | <!--TOTAL_VIEWS-->755<!--/TOTAL_VIEWS--> |
+| Views (14 days) | <!--TOTAL_VIEWS-->762<!--/TOTAL_VIEWS--> |
 
-<sub>Last updated: <!--LAST_UPDATED-->2026-12-11 14:04 UTC<!--/LAST_UPDATED--></sub>
+<sub>Last updated: <!--LAST_UPDATED-->2026-12-12 14:00 UTC<!--/LAST_UPDATED--></sub>
 
 ---
 
@@ -30,16 +30,16 @@ The dashboard automatically updates daily and shows trends for repositories, sta
 <!--TOP_REPOS_START-->
 | Repository | Views |
 |------------|-------|
-| [skills](https://github.com/foyzulkarim/skills) | 185 |
-| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 81 |
-| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 72 |
-| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 66 |
+| [skills](https://github.com/foyzulkarim/skills) | 192 |
+| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 80 |
+| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 69 |
+| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 65 |
 | [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 61 |
-| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 56 |
-| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 53 |
-| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 38 |
-| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 26 |
-| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 16 |
+| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 58 |
+| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 57 |
+| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 37 |
+| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 30 |
+| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 13 |
 
 <!--TOP_REPOS_END-->
 
