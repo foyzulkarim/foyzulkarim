@@ -6,13 +6,13 @@
 | Metric | Count |
 |--------|-------|
 | Repositories | <!--TOTAL_REPOS-->155<!--/TOTAL_REPOS--> |
-| Stars | <!--TOTAL_STARS-->1907<!--/TOTAL_STARS--> |
-| Forks | <!--TOTAL_FORKS-->621<!--/TOTAL_FORKS--> |
+| Stars | <!--TOTAL_STARS-->1908<!--/TOTAL_STARS--> |
+| Forks | <!--TOTAL_FORKS-->622<!--/TOTAL_FORKS--> |
 | Watchers | <!--TOTAL_WATCHERS-->230<!--/TOTAL_WATCHERS--> |
 | Followers | <!--TOTAL_FOLLOWERS-->1975<!--/TOTAL_FOLLOWERS--> |
-| Views (14 days) | <!--TOTAL_VIEWS-->615<!--/TOTAL_VIEWS--> |
+| Views (14 days) | <!--TOTAL_VIEWS-->681<!--/TOTAL_VIEWS--> |
 
-<sub>Last updated: <!--LAST_UPDATED-->2026-12-23 05:11 UTC<!--/LAST_UPDATED--></sub>
+<sub>Last updated: <!--LAST_UPDATED-->2026-12-24 05:18 UTC<!--/LAST_UPDATED--></sub>
 
 ---
 
@@ -30,16 +30,16 @@ The dashboard automatically updates daily and shows trends for repositories, sta
 <!--TOP_REPOS_START-->
 | Repository | Views |
 |------------|-------|
-| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 129 |
-| [skills](https://github.com/foyzulkarim/skills) | 77 |
-| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 72 |
-| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 61 |
-| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 45 |
-| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 33 |
-| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 28 |
+| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 168 |
+| [skills](https://github.com/foyzulkarim/skills) | 83 |
+| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 75 |
+| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 63 |
+| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 62 |
+| [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 30 |
 | [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 26 |
-| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 21 |
-| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 13 |
+| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 24 |
+| [ScreenshotTaker](https://github.com/foyzulkarim/ScreenshotTaker) | 21 |
+| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 20 |
 
 <!--TOP_REPOS_END-->
 
