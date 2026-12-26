@@ -10,9 +10,9 @@
 | Forks | <!--TOTAL_FORKS-->622<!--/TOTAL_FORKS--> |
 | Watchers | <!--TOTAL_WATCHERS-->230<!--/TOTAL_WATCHERS--> |
 | Followers | <!--TOTAL_FOLLOWERS-->1975<!--/TOTAL_FOLLOWERS--> |
-| Views (14 days) | <!--TOTAL_VIEWS-->680<!--/TOTAL_VIEWS--> |
+| Views (14 days) | <!--TOTAL_VIEWS-->682<!--/TOTAL_VIEWS--> |
 
-<sub>Last updated: <!--LAST_UPDATED-->2026-12-25 05:01 UTC<!--/LAST_UPDATED--></sub>
+<sub>Last updated: <!--LAST_UPDATED-->2026-12-26 04:59 UTC<!--/LAST_UPDATED--></sub>
 
 ---
 
@@ -30,16 +30,16 @@ The dashboard automatically updates daily and shows trends for repositories, sta
 <!--TOP_REPOS_START-->
 | Repository | Views |
 |------------|-------|
-| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 168 |
-| [skills](https://github.com/foyzulkarim/skills) | 83 |
-| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 75 |
-| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 63 |
-| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 62 |
+| [claude-lens](https://github.com/foyzulkarim/claude-lens) | 187 |
+| [skills](https://github.com/foyzulkarim/skills) | 76 |
+| [mernboilerplate-antd](https://github.com/foyzulkarim/mernboilerplate-antd) | 70 |
+| [nodejs-boilerplate](https://github.com/foyzulkarim/nodejs-boilerplate) | 69 |
+| [mern-video-streaming](https://github.com/foyzulkarim/mern-video-streaming) | 60 |
 | [rbac-react-redux-aspnetcore](https://github.com/foyzulkarim/rbac-react-redux-aspnetcore) | 30 |
-| [ip-camera-browser-client](https://github.com/foyzulkarim/ip-camera-browser-client) | 26 |
-| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 24 |
-| [ScreenshotTaker](https://github.com/foyzulkarim/ScreenshotTaker) | 21 |
-| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 20 |
+| [ScreenshotTaker](https://github.com/foyzulkarim/ScreenshotTaker) | 22 |
+| [linux-playbook-javascript](https://github.com/foyzulkarim/linux-playbook-javascript) | 19 |
+| [nextjs-lms-boilerplate](https://github.com/foyzulkarim/nextjs-lms-boilerplate) | 18 |
+| [terminal-in-browser](https://github.com/foyzulkarim/terminal-in-browser) | 12 |
 
 <!--TOP_REPOS_END-->
 

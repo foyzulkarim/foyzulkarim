@@ -1,15 +1,6 @@
 {
   "metrics": [
     {
-      "date": "2025-12-25",
-      "repositories": 123,
-      "stars": 1548,
-      "forks": 565,
-      "watchers": 228,
-      "followers": 1903,
-      "views_14d": 1581
-    },
-    {
       "date": "2025-12-26",
       "repositories": 123,
       "stars": 1551,
@@ -3284,6 +3275,15 @@
       "watchers": 230,
       "followers": 1975,
       "views_14d": 680
+    },
+    {
+      "date": "2026-12-26",
+      "repositories": 155,
+      "stars": 1908,
+      "forks": 622,
+      "watchers": 230,
+      "followers": 1975,
+      "views_14d": 682
     }
   ]
 }
